@@ -46,12 +46,12 @@ function App() {
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-white overflow-hidden flex flex-col items-center justify-center">
+    <div className="relative min-h-screen w-full overflow-hidden flex flex-col items-center justify-center">
       {/* Texture Overlay */}
       <PaperTexture />
 
       {/* Main Display Container */}
-      <main className={`relative z-10 w-full max-w-7xl px-4 text-center ${FONT_SIZE_BASE} ${FONT_SIZE_MD} ${FONT_SIZE_LG} font-medium leading-none tracking-tight text-black mb-32`}>
+      <main className={`relative z-10 w-full max-w-7xl px-4 text-center ${FONT_SIZE_BASE} ${FONT_SIZE_MD} ${FONT_SIZE_LG} font-medium leading-none tracking-tight text-black mb-32`} style={{ filter: 'url(#inkFilter)' }}>
         {/* Helper message visible only when display text is empty */}
         {displayText.length === 0 && (
           <div className="absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none select-none text-2xl md:text-4xl">
